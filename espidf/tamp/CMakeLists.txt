@@ -5,7 +5,7 @@
 # https://docs.espressif.com/projects/esp-idf/en/latest/api-guides/build-system.html
 # The following five lines of boilerplate have to be in your project's
 # CMakeLists in this exact order for cmake to work correctly
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 
 if(IDF_VER_MAJOR EQUAL 4 AND IDF_VER_MINOR LESS 5)
     # ESP-IDF 4.0 -> 4.4: default compiler is C++11; enable C++17 safely
